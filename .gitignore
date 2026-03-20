@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.env
+
+artifacts/*.png
+artifacts/*.html
+
+playwright-report/
+test-results/

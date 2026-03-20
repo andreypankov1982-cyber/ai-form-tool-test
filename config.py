@@ -1,0 +1,6 @@
+SITE_URL = "https://sixmo.ru/"
+HEADLESS = False
+DEFAULT_TIMEOUT_MS = 25000
+BROWSER_CHANNEL = "chrome"
+DEBUG_WAIT_MS = 0
+KEEP_BROWSER_OPEN = False
